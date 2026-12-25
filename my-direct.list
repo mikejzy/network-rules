@@ -1,5 +1,5 @@
 # 我的直连：合并公司软路由、家里软路由与手机 Surge 原有直连规则
-# 共 110 条；引用时指定 DIRECT 策略。
+# 共 120 条，引用时指定 DIRECT 策略。
 DOMAIN-SUFFIX,duanxiaoli.com
 DOMAIN-SUFFIX,8008205555.cn
 DOMAIN-SUFFIX,8008205555.com
@@ -111,3 +111,13 @@ DOMAIN,prostun-cn.ugreengroup.com
 DOMAIN-SUFFIX,huangguoduanju.net
 DOMAIN,hddjai19.app
 DOMAIN-SUFFIX,canyuanguoji.com
+# 网易 UU 远程（GameViewer）
+DOMAIN-SUFFIX,uuyc.163.com
+DOMAIN-SUFFIX,nrd.nie.163.com
+DOMAIN,uuyc.webapp.163.com
+DOMAIN,uuyc-aide-customer.webapp.163.com
+DOMAIN,uuyc.res.netease.com
+DOMAIN,gv.res.netease.com
+DOMAIN,uuyc-res.fp.ps.netease.com
+DOMAIN,nrd-ugc.fp.ps.netease.com
+DOMAIN,gameviewer.qiyukf.com
